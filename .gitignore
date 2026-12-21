@@ -101,3 +101,5 @@ logs/
 credentials.json
 token.json
 service-account*.json
+
+example.py
